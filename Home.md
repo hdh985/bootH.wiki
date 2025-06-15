@@ -12,7 +12,16 @@
 
 ## 사용 기술 스택
 
+- **FrontEnd** : React
+
+- **BackEnd** : Java , Spring Boot, Python, FastAPI, MySQL
+
+- **Cloud Infra** : AWS EC2, Cloud Front, S3, VPC , RDS, ALB, Docker, ECR , CodeDeploy, Kubernetes
+
+
 ## 개발 인원
+
+- **1명**
 
 ## 📁개발기간
 
